@@ -1,4 +1,4 @@
-
+#youtube #transcript #war #middleeast
 # John Kiriakou Interview
 ### Concerning Middle East Mess Caused by Trump
 ---
