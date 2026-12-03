@@ -17,3 +17,6 @@ Obsidian/.alternateobsidian/
 # OS junk
 .DS_Store
 Thumbs.db
+
+# Other files to ignore
+Obsidian/Ignore
